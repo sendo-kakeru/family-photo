@@ -9,7 +9,7 @@
     "node": "26.14.0"
   },
   "name": "family-photo",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "private": true,
   "scripts": {
     "build": "turbo run build",
