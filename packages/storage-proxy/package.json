@@ -1,11 +1,11 @@
 {
   "dependencies": {
     "aws4fetch": "1.0.20",
-    "hono": "4.13.17",
-    "jose": "6.2.17"
+    "hono": "5.0.3",
+    "jose": "6.3.1"
   },
   "devDependencies": {
-    "wrangler": "4.159.0"
+    "wrangler": "4.173.1"
   },
   "name": "@repo/storage-proxy",
   "scripts": {

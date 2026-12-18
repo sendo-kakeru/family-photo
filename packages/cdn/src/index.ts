@@ -265,7 +265,9 @@ function validateKey(key: string): string | null {
 }
 
 // クエリパラメータのバリデーション
-function validateQuery(query: Record<string, string>): string | null {
+function validateQuery(
+  query: Record<string, string | undefined>,
+): string | null {
   if (query.w !== undefined) {
     const w = Number(query.w);
     if (!Number.isInteger(w) || w <= 0) {
@@ -401,7 +403,7 @@ async function fetchFromMediaProcessor(
 async function fetchFromOrigin(
   c: Context<HonoEnv>,
   key: string,
-  query: Record<string, string>,
+  query: Record<string, string | undefined>,
   download: boolean,
   mediaType: MediaType,
   cacheKeyUrl: string,
