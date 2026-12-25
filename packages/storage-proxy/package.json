@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "aws4fetch": "1.0.20",
-    "hono": "5.0.3",
+    "hono": "5.0.4",
     "jose": "6.3.1"
   },
   "devDependencies": {
